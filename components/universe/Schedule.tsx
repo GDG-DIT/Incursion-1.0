@@ -64,7 +64,7 @@ export default function Schedule() {
           </div>
           <h2 className="universe-section-title">The Convergence Roadmap</h2>
           <p className="universe-section-desc">
-            Seven mission milestones leading from national online registration to the 24-hour offline showdown at DYPIT Pune.
+            Six mission rounds leading from national online registration to the 24-hour offline showdown at DYPIT Pune.
           </p>
 
           {/* Schedule Mode Switcher */}
@@ -91,7 +91,7 @@ export default function Schedule() {
             {/* The Winding Cosmic Serpentine S-Curve Path */}
             <div className="serpentine-svg-container" aria-hidden="true">
               <svg
-                viewBox="0 0 1000 1750"
+                viewBox="0 0 1000 1490"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 preserveAspectRatio="none"
@@ -112,8 +112,7 @@ export default function Schedule() {
                      C 780 440, 220 440, 220 560 
                      C 220 680, 780 680, 780 800 
                      C 780 920, 220 920, 220 1040 
-                     C 220 1160, 780 1160, 780 1280 
-                     C 780 1420, 500 1420, 500 1560"
+                     C 220 1180, 500 1180, 500 1300"
                   stroke="rgba(63, 224, 142, 0.12)"
                   strokeWidth="22"
                   strokeLinecap="round"
@@ -126,8 +125,7 @@ export default function Schedule() {
                      C 780 440, 220 440, 220 560 
                      C 220 680, 780 680, 780 800 
                      C 780 920, 220 920, 220 1040 
-                     C 220 1160, 780 1160, 780 1280 
-                     C 780 1420, 500 1420, 500 1560"
+                     C 220 1180, 500 1180, 500 1300"
                   stroke="rgba(63, 224, 142, 0.32)"
                   strokeWidth="3.5"
                   strokeDasharray="8 12"
@@ -141,8 +139,7 @@ export default function Schedule() {
                      C 780 440, 220 440, 220 560 
                      C 220 680, 780 680, 780 800 
                      C 780 920, 220 920, 220 1040 
-                     C 220 1160, 780 1160, 780 1280 
-                     C 780 1420, 500 1420, 500 1560"
+                     C 220 1180, 500 1180, 500 1300"
                   stroke="url(#laserGrad)"
                   strokeWidth="4"
                   strokeLinecap="round"
@@ -154,12 +151,12 @@ export default function Schedule() {
             {/* Checkpoint Milestones Along the Serpentine Curve */}
             <div className="serpentine-milestones">
               {TIMELINE.map((item, index) => {
-                const img = MILESTONE_IMAGES[index] || MILESTONE_IMAGES[0];
+                const isLive = Boolean(item.live);
+                const isGrandFinale = index === TIMELINE.length - 1;
+                const img = isGrandFinale ? '/media/doom-throne.webp' : MILESTONE_IMAGES[index] || MILESTONE_IMAGES[0];
                 const isHovered = hoveredIndex === index;
                 const isDimmed = hoveredIndex !== null && !isHovered;
-                const isLive = index === 0;
-                const isGrandFinale = index === 6;
-                const isEven = index % 2 === 0; // 0, 2, 4 are left; 1, 3, 5 are right; 6 is center
+                const isEven = index % 2 === 0; // 0, 2, 4 are left; 1, 3 are right; 5 is center
 
                 return (
                   <div
@@ -200,7 +197,7 @@ export default function Schedule() {
                         {isGrandFinale ? (
                           <span className="badge-finale">GRAND FINALE</span>
                         ) : isLive ? (
-                          <span className="badge-live">STAGE 01 · ACTIVE</span>
+                          <span className="badge-live">STAGE 0{index + 1} · ACTIVE</span>
                         ) : (
                           <span>STAGE 0{index + 1}</span>
                         )}
