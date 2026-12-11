@@ -16,6 +16,7 @@ import {
   X,
   ChevronDown,
   ChevronUp,
+  Info,
 } from 'lucide-react';
 import '../universe/universe.css';
 import BackgroundVideo from '../../components/universe/BackgroundVideo';
@@ -220,6 +221,16 @@ function ProblemsContent() {
                     </a>
                   </div>
 
+                  {track.importantNotice && (
+                    <div className="problems-track-notice" role="note">
+                      <div className="problems-track-notice-badge">
+                        <Info className="w-3.5 h-3.5 shrink-0" />
+                        <span>RINGS PS · R3 TOOLS NOTICE</span>
+                      </div>
+                      <p className="problems-track-notice-text">{track.importantNotice}</p>
+                    </div>
+                  )}
+
                   <div className="problems-grid">
                     {track.problems.map((ps) => (
                       <article
@@ -279,6 +290,14 @@ function ProblemsContent() {
                               <span className="problems-ps-meta-label">BUILD ON</span>
                               <p className="problems-ps-meta-val">{ps.buildOn}</p>
                             </div>
+                            {ps.dataToolsNotice && (
+                              <div className="problems-ps-notice-pill">
+                                <Info className="w-3.5 h-3.5 shrink-0" />
+                                <span>
+                                  <strong>R3 Only (Data &amp; Tools):</strong> Follow PS directly for R1 &amp; R2 (no Rings consultation needed)
+                                </span>
+                              </div>
+                            )}
                           </div>
                         </div>
 
@@ -379,6 +398,12 @@ function ProblemsContent() {
 
               <div className="problems-modal-block">
                 <div className="problems-modal-block-title">04 DATA &amp; TOOLS</div>
+                {selectedPs.ps.dataToolsNotice && (
+                  <div className="problems-modal-tools-notice">
+                    <Info className="w-4 h-4 shrink-0" />
+                    <span>{selectedPs.ps.dataToolsNotice}</span>
+                  </div>
+                )}
                 <ul>
                   {selectedPs.ps.dataAndTools.map((item) => (
                     <li key={item}>{item}</li>

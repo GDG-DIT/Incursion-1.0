@@ -12,6 +12,7 @@ export interface ProblemStatement {
   background: string;
   objective: string;
   suggestedFocusAreas: string[];
+  dataToolsNotice?: string;
   dataAndTools: string[];
   mustShowDemo: string;
   bonus: string[];
@@ -25,6 +26,7 @@ export interface TrackProblems {
   name: string;
   tag: string;
   themeNote: string;
+  importantNotice?: string;
   accentColor: 'emerald' | 'gold';
   trackPdfUrl: string;
   problems: ProblemStatement[];
@@ -56,6 +58,8 @@ export const TRACK_PROBLEMS: TrackProblems[] = [
     name: 'ROGUE PROTOCOL',
     tag: 'AI & Agentic Systems · Powered by Rings',
     themeNote: 'AI that takes real actions, not chatbots. Must be safe, Indian-language, Indian conditions.',
+    importantNotice:
+      'Rings Platform & Data & Tools access (RP-3 & RP-4) applies only to Round 3 (Grand Finale). No Rings setup or consultation is required for Round 1 (PPT Submission) or Round 2 (Working Prototype) — simply follow the Problem Statement.',
     accentColor: 'emerald',
     trackPdfUrl: '/ps/Incursion2027_Track1_Rogue_Protocol.pdf',
     problems: [
@@ -82,8 +86,10 @@ export const TRACK_PROBLEMS: TrackProblems[] = [
           'A plain-language action log, with undo wherever possible',
           'Instructions or output in at least one Indian language',
         ],
+        dataToolsNotice:
+          'Round 3 (Grand Finale) Only — Rings platform setup & Data & Tools access is strictly for Round 3 finalists. No Rings access or consultation is needed for Round 1 (PPT) or Round 2 (Prototype) — just follow the Problem Statement.',
         dataAndTools: [
-          'Rings (free for all Rogue Protocol teams; Windows access provided for macOS/Linux teams)',
+          'Rings (for Round 3 Grand Finale teams; free Windows access provided for macOS/Linux teams in R3)',
           'Any AI provider supported by Rings (Google Gemini, Groq, OpenRouter free models, or local Ollama / LM Studio)',
           'Synthetic files, folders, documents and inboxes (no real personal data)',
           'Speech toolkit such as Bhashini for Indian-language voice, if used',
@@ -126,8 +132,10 @@ export const TRACK_PROBLEMS: TrackProblems[] = [
           'Selective disclosure: name and college hidden until the user chooses to reveal them',
           'Plain-language skill summary in English and at least one Indian language, with limitations stated',
         ],
+        dataToolsNotice:
+          'Round 3 (Grand Finale) Only — Rings platform setup & Data & Tools access is strictly for Round 3 finalists. No Rings access or consultation is needed for Round 1 (PPT) or Round 2 (Prototype) — just follow the Problem Statement.',
         dataAndTools: [
-          'Rings (Windows desktop application, free for Rogue Protocol teams)',
+          'Rings (Windows desktop application, provided in Round 3 Grand Finale for all Rogue Protocol finalists)',
           'Synthetic activity logs for at least three personas: genuine worker, padded profile, scripted fake',
           'Open-source cryptography libraries for signing and hashing',
           'Any AI provider supported by Rings or local Ollama / LM Studio; Bhashini for Indian-language output',
