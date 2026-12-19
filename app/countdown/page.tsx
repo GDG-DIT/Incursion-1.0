@@ -143,19 +143,6 @@ export default function CountdownPage() {
         <h1 className="end-tease-title">SOMETHING BIG IS HERE</h1>
 
         <DoomsdayCountdown />
-
-        <div style={{ marginTop: '24px' }}>
-          <a
-            href="https://discord.gg/QYQZBEmgQ"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="countdown-discord-btn"
-            title="Join the Official Incursion 2027 Discord Community"
-          >
-            <span>JOIN THE DISCORD</span>
-            <span className="countdown-discord-arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
       </main>
 
       {/* Floating Return Button */}

@@ -79,7 +79,7 @@ export default function DoomsdayCountdown() {
       </div>
 
       <div className="countdown-footer">
-        <span>30 JANUARY 2027 // 10:00 AM IST</span>
+        <span>30 JANUARY 2027 · 10:00 AM IST</span>
       </div>
     </div>
   );

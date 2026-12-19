@@ -2,11 +2,15 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { REGISTER_URL } from '../../lib/content';
 import AudioPlayer from './AudioPlayer';
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
+  const isProblemsPage = pathname === '/problems';
+  const sectionPrefix = pathname === '/universe' ? '' : '/universe';
 
   return (
     <header className="universe-navbar">
@@ -31,11 +35,18 @@ export default function Navbar() {
 
       {/* Desktop Nav Links */}
       <nav className="universe-nav-links">
-        <a href="#about">About</a>
-        <a href="#tracks">Tracks</a>
-        <a href="#schedule">Schedule</a>
-        <a href="#prizes">Prizes</a>
-        <a href="#sponsors">Sponsors</a>
+        <a href={`${sectionPrefix}#about`}>About</a>
+        <a href={`${sectionPrefix}#tracks`}>Tracks</a>
+        <Link
+          href="/problems"
+          className={`universe-nav-problems ${isProblemsPage ? 'is-active' : ''}`}
+        >
+          <span className="universe-nav-problems-dot" aria-hidden="true" />
+          <span>Problems</span>
+        </Link>
+        <a href={`${sectionPrefix}#schedule`}>Schedule</a>
+        <a href={`${sectionPrefix}#prizes`}>Prizes</a>
+        <a href={`${sectionPrefix}#sponsors`}>Sponsors</a>
         <Link href="/" className="universe-nav-replay">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" width="12" height="12">
             <path d="M6 3L1 8l5 5M1 8h14" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -79,11 +90,19 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       <div className={`universe-mobile-menu ${mobileOpen ? 'open' : ''}`}>
-        <a href="#about" onClick={() => setMobileOpen(false)}>About</a>
-        <a href="#tracks" onClick={() => setMobileOpen(false)}>Tracks</a>
-        <a href="#schedule" onClick={() => setMobileOpen(false)}>Schedule</a>
-        <a href="#prizes" onClick={() => setMobileOpen(false)}>Prizes</a>
-        <a href="#sponsors" onClick={() => setMobileOpen(false)}>Sponsors</a>
+        <Link
+          href="/problems"
+          onClick={() => setMobileOpen(false)}
+          className={`universe-mobile-problems ${isProblemsPage ? 'is-active' : ''}`}
+        >
+          <span className="universe-nav-problems-dot" aria-hidden="true" />
+          <span>Problem Statements &amp; PPT</span>
+        </Link>
+        <a href={`${sectionPrefix}#about`} onClick={() => setMobileOpen(false)}>About</a>
+        <a href={`${sectionPrefix}#tracks`} onClick={() => setMobileOpen(false)}>Tracks</a>
+        <a href={`${sectionPrefix}#schedule`} onClick={() => setMobileOpen(false)}>Schedule</a>
+        <a href={`${sectionPrefix}#prizes`} onClick={() => setMobileOpen(false)}>Prizes</a>
+        <a href={`${sectionPrefix}#sponsors`} onClick={() => setMobileOpen(false)}>Sponsors</a>
         <Link href="/" onClick={() => setMobileOpen(false)} style={{ color: 'var(--em)' }}>
           ← Replay Film Experience
         </Link>

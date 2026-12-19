@@ -46,7 +46,7 @@ export default function Footer() {
               Dr. D. Y. Patil Institute of Technology, Pimpri, Pune.
             </p>
             <div className="universe-footer-tagline">
-              30–31 January 2027 // Theme: &ldquo;Doomsday Times Run Out&rdquo;
+              30–31 January 2027 · Theme: &ldquo;Doomsday Times Run Out&rdquo;
             </div>
           </div>
 
@@ -54,11 +54,12 @@ export default function Footer() {
           <div>
             <div className="universe-footer-col-title">Command Navigation</div>
             <ul className="universe-footer-links">
-              <li><a href="#about">About Event &amp; Eligibility</a></li>
-              <li><a href="#tracks">5 Hackathon Tracks</a></li>
-              <li><a href="#schedule">Timeline &amp; Schedule</a></li>
-              <li><a href="#prizes">Prize Pool (₹2 Lakh)</a></li>
-              <li><a href="#sponsors">Partners &amp; Organizers</a></li>
+              <li><Link href="/universe#about">About Event &amp; Eligibility</Link></li>
+              <li><Link href="/universe#tracks">5 Hackathon Tracks</Link></li>
+              <li><Link href="/problems">Problem Statements &amp; PPT</Link></li>
+              <li><Link href="/universe#schedule">Timeline &amp; Schedule</Link></li>
+              <li><Link href="/universe#prizes">Prize Pool (₹2 Lakh)</Link></li>
+              <li><Link href="/universe#sponsors">Partners &amp; Organizers</Link></li>
               <li><Link href="/countdown">Doomsday Clock Countdown</Link></li>
             </ul>
           </div>
@@ -78,16 +79,6 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href="https://discord.gg/QYQZBEmgQ"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="Incursion Discord Community"
-                >
-                  Discord: Join Server ↗
-                </a>
-              </li>
-              <li>
                 <a href="https://www.instagram.com/gdg.dit" target="_blank" rel="noopener noreferrer">
                   Instagram: @gdg.dit ↗
                 </a>
@@ -100,11 +91,6 @@ export default function Footer() {
               <li>
                 <a href="mailto:gdg.dit@dypvp.edu.in">
                   Email: gdg.dit@dypvp.edu.in
-                </a>
-              </li>
-              <li>
-                <a href="https://discord.gg/QYQZBEmgQ" target="_blank" rel="noopener noreferrer">
-                  Join our Discord
                 </a>
               </li>
               <div className="universe-footer-contacts-row">
@@ -158,7 +144,7 @@ export default function Footer() {
         <div className="universe-footer-bottom">
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
             <img src="/gdg-logo.svg" alt="GDG Logo" style={{ height: '16px', width: 'auto' }} />
-            <span>© 2027 INCURSION // GDG on Campus, Dr. D. Y. Patil Institute of Technology, Pimpri, Pune.</span>
+            <span>© 2027 INCURSION · GDG on Campus, Dr. D. Y. Patil Institute of Technology, Pimpri, Pune.</span>
           </div>
           <div style={{ display: 'flex', gap: '20px' }}>
             <span>24 Hours National Hackathon</span>

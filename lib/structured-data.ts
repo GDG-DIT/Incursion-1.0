@@ -20,7 +20,6 @@ export function getOrganizationSchema(siteUrl: string = SITE_URL) {
     sameAs: [
       'https://www.instagram.com/gdg.dit',
       'https://www.linkedin.com/company/gdg-dit/',
-      'https://discord.gg/QYQZBEmgQ',
       'https://gdg.community.dev/',
     ],
     contactPoint: {

@@ -59,7 +59,7 @@ function HeroStage() {
               alt="GDG on Campus Dr. D. Y. Patil Institute of Technology Pune"
             />
             <span className="hero-eyebrow-sep" aria-hidden="true" />
-            <span className="hero-eyebrow-text">GDG on Campus // DYPIT Pune presents</span>
+            <span className="hero-eyebrow-text">GDG on Campus · DYPIT Pune presents</span>
           </div>
         </div>
         <h1 id="hero-title" aria-label="INCURSION 2027">
@@ -131,7 +131,7 @@ export default function IncursionExperience() {
           <span className="stage-tease-alert">The multiverse is collapsing</span>
           <strong className="stage-tease-title">INCURSION <em>2027</em></strong>
           <strong className="stage-tease-subtitle">The final hour begins.</strong>
-          <span className="stage-tease-meta">30 — 31 January 2027 // Pune, India</span>
+          <span className="stage-tease-meta">30 — 31 January 2027 · Pune, India</span>
         </div>
         <div className="t warn" data-w="7.0,7.6,9.4,9.9"><h2>Something's coming, Something we may not be able to&nbsp;deter.</h2></div>
         <HeroStage />

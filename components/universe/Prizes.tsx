@@ -58,7 +58,7 @@ export default function Prizes() {
         <div className="universe-section-header">
           <div className="universe-eyebrow">The Vibranium Vault</div>
           <h2 id="prizes-section-heading" className="universe-section-title">
-            Hackathon with ₹2 Lakh Prize Pool // ₹2,00,000 Total Cash
+            Hackathon with ₹2 Lakh Prize Pool - ₹2,00,000 Total Cash
           </h2>
           <p className="universe-section-desc">
             A combined ₹2,00,000 (₹2 Lakh) direct cash prize pool distributed across top national podium finishes,

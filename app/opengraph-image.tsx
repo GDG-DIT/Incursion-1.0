@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const runtime = 'nodejs';
+export const dynamic = 'force-static';
 
 export const alt = 'INCURSION 2027 - 24-Hour National Level Hackathon in Pune | GDG on Campus DYPIT';
 
@@ -81,7 +81,7 @@ export default async function Image() {
               textTransform: 'uppercase',
             }}
           >
-            30–31 January 2027 // Pune, India
+            30–31 January 2027 · Pune, India
           </div>
         </div>
 

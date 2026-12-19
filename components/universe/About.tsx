@@ -14,7 +14,7 @@ export default function About() {
             <div className="universe-eyebrow" style={{ margin: 0 }}>Classified Mission Briefing</div>
           </div>
           <h2 id="about-section-heading" className="universe-section-title">
-            National Level Hackathon in Pune // INCURSION 2027
+            National Level Hackathon in Pune - INCURSION 2027
           </h2>
           <p className="universe-section-desc">
             INCURSION 2027 is a premier national-level 24-hour student hackathon organized by GDG on Campus,

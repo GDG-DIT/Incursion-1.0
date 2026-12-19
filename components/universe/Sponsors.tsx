@@ -34,7 +34,7 @@ export default function Sponsors() {
               style={{ height: '24px', width: 'auto' }}
             />
             <span style={{ fontSize: '15px', fontWeight: 600, color: 'var(--text)', letterSpacing: '0.02em' }}>
-              GDG on Campus // Dr. D. Y. Patil Institute of Technology, Pimpri, Pune
+              GDG on Campus · Dr. D. Y. Patil Institute of Technology, Pimpri, Pune
             </span>
           </div>
         </div>

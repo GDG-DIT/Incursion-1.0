@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import {
   Cpu,
   ShieldAlert,
@@ -7,10 +8,12 @@ import {
   Landmark,
   Network,
   Sparkles,
+  FileText,
 } from 'lucide-react';
 
 export interface TrackItem {
   id: string;
+  slug: string;
   number: string;
   name: string;
   tag: string;
@@ -23,6 +26,7 @@ export interface TrackItem {
 const TRACKS: TrackItem[] = [
   {
     id: 'SECTOR 01',
+    slug: 'rogue-protocol',
     number: '01',
     name: 'ROGUE PROTOCOL',
     tag: 'AI & AGENTIC AI HACKATHON TRACK',
@@ -34,6 +38,7 @@ const TRACKS: TrackItem[] = [
   },
   {
     id: 'SECTOR 02',
+    slug: 'firewall-zero',
     number: '02',
     name: 'FIREWALL ZERO',
     tag: 'CYBERSECURITY & FINTECH HACKATHON TRACK',
@@ -45,6 +50,7 @@ const TRACKS: TrackItem[] = [
   },
   {
     id: 'SECTOR 03',
+    slug: 'final-hour',
     number: '03',
     name: 'FINAL HOUR',
     tag: 'OPEN INNOVATION HACKATHON TRACK',
@@ -56,6 +62,7 @@ const TRACKS: TrackItem[] = [
   },
   {
     id: 'SECTOR 04',
+    slug: 'glass-wall',
     number: '04',
     name: 'GLASS WALL',
     tag: 'GOVTECH & GOVERNANCE HACKATHON TRACK',
@@ -67,6 +74,7 @@ const TRACKS: TrackItem[] = [
   },
   {
     id: 'SECTOR 05',
+    slug: 'survival-city',
     number: '05',
     name: 'SURVIVAL CITY',
     tag: 'SMART CITIES & CIVIC TECH HACKATHON TRACK',
@@ -86,11 +94,11 @@ export default function Tracks() {
         <div className="doom-tracks-header">
           <div className="universe-eyebrow">
             <Sparkles className="inline-block w-3.5 h-3.5 mr-1 text-emerald-400" />
-            Battleground Domains // Latverian Incursion Deck
+            Battleground Domains · Latverian Incursion Deck
           </div>
 
           <h2 id="tracks-section-heading" className="universe-section-title">
-            The 5 Incursion Chambers // Hackathon Tracks
+            The 5 Incursion Chambers - Hackathon Tracks
           </h2>
 
           <p className="universe-section-desc">
@@ -142,6 +150,15 @@ export default function Tracks() {
                       <span>{v}</span>
                     </span>
                   ))}
+                </div>
+
+                {/* Problem Statements Link */}
+                <div className="doom-card-ps-footer">
+                  <Link href={`/problems?track=${track.slug}`} className="doom-card-ps-link">
+                    <FileText className="w-3.5 h-3.5" />
+                    <span>View 4 Problem Statements</span>
+                    <span aria-hidden="true">→</span>
+                  </Link>
                 </div>
               </div>
             );
