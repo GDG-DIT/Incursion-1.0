@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const runtime = 'nodejs';
+export const dynamic = 'force-static';
 
 export const alt = 'INCURSION 2027 - 24-Hour National Level Hackathon in Pune | GDG on Campus DYPIT';
 
